@@ -26,6 +26,11 @@ function limit_function(func, limit) {
     }
   };
 }
+//delay function Waits until the user stops triggering the function for a certain time, then runs it.
+// if i removed it The function would run on every single event — e.g., typing each letter triggers the function immediately, which can be slow or spammy.
+//limit_function Lets the function run at most once every X milliseconds, no matter how many times the event happens.
+//if i removed it The function would run continuously for every small event, which can make the page lag or crash for heavy operations.
+//(both are self study and not in the sessions)
 
 function get_storage(key, default_value) {
   try {
